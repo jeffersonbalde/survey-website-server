@@ -10,3 +10,10 @@ Route::get('/user', function (Request $request) {
 
 Route::get('/ideas', [IdeaController::class, 'index']);
 Route::post('/ideas', [IdeaController::class, 'store']);
+
+Route::get('/test', function () {
+    return response()->json([
+        'status' => 'success',
+        'message' => 'API is working'
+    ]);
+});
